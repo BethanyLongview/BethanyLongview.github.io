@@ -9,10 +9,10 @@ Life at Bethany happens all week long. Beyond Sunday worship, we gather for stud
 
 ## This Month's Calendar
 
-See when everything meets at a glance — <a href="{{ "/assets/images/november-2026-calendar.jpg" | relative_url }}" target="_blank" rel="noopener">click the calendar to open it full size</a>.
+See when everything meets at a glance — <a href="{{ "/assets/images/december-2026-calendar.jpg" | relative_url }}" target="_blank" rel="noopener">click the calendar to open it full size</a>.
 
-<a href="{{ "/assets/images/november-2026-calendar.jpg" | relative_url }}" target="_blank" rel="noopener">
-  <img src="{{ "/assets/images/november-2026-calendar.jpg" | relative_url }}" class="img-fluid rounded w-100 mb-4" style="border:1px solid #eee;" alt="Bethany Lutheran November 2026 calendar of events" loading="lazy">
+<a href="{{ "/assets/images/december-2026-calendar.jpg" | relative_url }}" target="_blank" rel="noopener">
+  <img src="{{ "/assets/images/december-2026-calendar.jpg" | relative_url }}" class="img-fluid rounded w-100 mb-4" style="border:1px solid #eee;" alt="Bethany Lutheran December 2026 calendar of events" loading="lazy">
 </a>
 
 ## Moments at the Lake (Sunday Scripture Study)

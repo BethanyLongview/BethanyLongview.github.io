@@ -343,9 +343,10 @@ The home page shows this month's **calendar** alongside a couple of **announceme
 sheets**, side by side — each one clickable to open full size. They're simply images that
 live in `assets/images/`:
 
-- `november-2026-calendar.jpg` — the monthly calendar
+- `december-2026-calendar.jpg` — the monthly calendar
 - `announcement-weekly.jpg` — the weekly newsletter / announcements sheet
-- `announcement-sip-craft.jpg` — a featured event flyer
+
+The featured-event box beside the weekly sheet is plain text in `index.html`.
 
 Because they're dated, they need swapping as the month and week roll over. The simplest
 routine is to **keep the same file name**, so nothing in `index.html` has to change — you
