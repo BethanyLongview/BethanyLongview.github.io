@@ -344,7 +344,7 @@ sheets**, side by side — each one clickable to open full size. They're simply 
 live in `assets/images/`:
 
 - `december-2026-calendar.jpg` — the monthly calendar
-- `announcement-weekly.jpg` — the weekly newsletter / announcements sheet
+- `announcement-weekly.jpg` — the weekly announcements sheet
 
 The featured-event box beside the weekly sheet is plain text in `index.html`.
 
