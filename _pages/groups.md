@@ -39,7 +39,7 @@ Come, musicians and singers, and join Dorothy McMillan each Sunday to lead our m
 
 Bethany partners in the community effort to feed our neighbors through **FISH** food distributions, providing groceries to families and individuals facing hard times across Cowlitz County. It's a hands-on way to live out our calling to care for one another.
 
-The next scheduled distribution dates are **September 14 and November 6**. To learn more about food assistance and the agencies we partner with, visit [Lower Columbia CAP](https://lowercolumbiacap.org/). Want to help? Contact the church office to volunteer.
+The 2027 distribution dates are **February 16, March 29, July 19, September 7, November 1, and December 13**. To learn more about food assistance and the agencies we partner with, visit [Lower Columbia CAP](https://lowercolumbiacap.org/). Want to help? Contact the church office to volunteer.
 
 ## Duct Tape Team
 
