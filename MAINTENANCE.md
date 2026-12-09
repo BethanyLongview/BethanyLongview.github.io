@@ -377,6 +377,16 @@ fast-loading image and drop it in `assets/images/`. Review the change, then **Co
 - Use lowercase, hyphenated names with no spaces: `fall-festival-2026.jpg`.
 - Resize large photos before adding them (long edge ~2000px is plenty) so pages stay fast.
 - Reference an image in a page as `/assets/images/fall-festival-2026.jpg`.
+- **WebP copies.** Most photos have a smaller `.webp` copy beside them (same name,
+  `.webp` ending), which modern browsers load instead. Nothing breaks without one; the
+  page just loads the `.jpg`. To make one for a new photo, ask Copilot to run
+  `cwebp -q 75 -m 6 fall-festival-2026.jpg -o fall-festival-2026.webp` in `assets/images/`.
+- **If you replace a photo but keep its name**, delete its old `.webp` copy (or make a new
+  one). Otherwise visitors keep seeing the old picture. The calendar and weekly
+  announcements sheet (7e) deliberately have **no** `.webp` copy, so swapping them is safe.
+- **Accessibility.** Every image needs a short `alt="…"` description, and new links inside
+  paragraphs stay underlined automatically. Check a change with Lighthouse
+  (pagespeed.web.dev): the target is Accessibility 100.
 
 ---
 

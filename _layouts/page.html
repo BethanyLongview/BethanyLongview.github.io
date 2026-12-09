@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<section class="hero-wrap hero-wrap-2" style="background-image: url('{{ page.header_image | default: "/assets/images/sanctuary-narthex.jpg" | relative_url }}'); background-position: {{ page.header_position | default: 'top center' }};">
+<section class="hero-wrap hero-wrap-2" style="{% assign hdr_img = page.header_image | default: "/assets/images/sanctuary-narthex.jpg" %}{% include bg-image.html src=hdr_img %} background-position: {{ page.header_position | default: 'top center' }};">
   <div class="overlay"></div>
   <div class="container">
     <div class="row no-gutters slider-text align-items-end justify-content-center">

@@ -1,0 +1,7 @@
+{%- comment -%}
+  <img> with its WebP twin offered first when one exists.
+  Usage: {% include picture.html src="/assets/images/foo.jpg" alt="..." class="img-fluid" width="1600" height="1236" lazy=true style="..." %}
+{%- endcomment -%}
+{%- assign pic_webp = include.src | replace: ".jpg", ".webp" | replace: ".jpeg", ".webp" | replace: ".png", ".webp" -%}
+{%- assign pic_twin = site.static_files | where: "path", pic_webp | first -%}
+<picture>{% if pic_twin and pic_webp != include.src %}<source srcset="{{ pic_webp | relative_url }}" type="image/webp">{% endif %}<img src="{{ include.src | relative_url }}" alt="{{ include.alt }}"{% if include.class %} class="{{ include.class }}"{% endif %}{% if include.width %} width="{{ include.width }}" height="{{ include.height }}"{% endif %}{% if include.style %} style="{{ include.style }}"{% endif %}{% if include.lazy %} loading="lazy" decoding="async"{% endif %}></picture>

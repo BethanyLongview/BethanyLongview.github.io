@@ -1,0 +1,12 @@
+{%- comment -%}
+  Inline-style fragment for a background photo, with the WebP twin first when one exists.
+  Usage: style="{% include bg-image.html src="/assets/images/foo.jpg" %}"
+  Browsers without image-set() keep the first declaration (the original file).
+  A new photo gets its twin with: cwebp -q 75 -m 6 foo.jpg -o foo.webp
+{%- endcomment -%}
+{%- assign bg_src = include.src -%}
+{%- assign bg_ext = bg_src | split: "." | last | downcase -%}
+{%- assign bg_type = "image/jpeg" -%}{%- if bg_ext == "png" -%}{%- assign bg_type = "image/png" -%}{%- endif -%}
+{%- assign bg_webp = bg_src | replace: ".jpg", ".webp" | replace: ".jpeg", ".webp" | replace: ".png", ".webp" -%}
+{%- assign bg_twin = site.static_files | where: "path", bg_webp | first -%}
+background-image: url('{{ bg_src | relative_url }}');{% if bg_twin and bg_webp != bg_src %} background-image: image-set(url('{{ bg_webp | relative_url }}') type('image/webp'), url('{{ bg_src | relative_url }}') type('{{ bg_type }}'));{% endif %}
