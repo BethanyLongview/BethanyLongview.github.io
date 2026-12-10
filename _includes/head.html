@@ -25,7 +25,7 @@
 {%- endif %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Raleway:wght@100;200;300;400;500;600;700;800;900&family=Crimson+Text:ital,wght@0,400;1,400&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Raleway:wght@100;200;300;400;500;600;700;800;900&family=Crimson+Text:ital,wght@0,400;1,400&display=swap"></noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Raleway:wght@100;200;300;400;500;600;700;800;900&family=Crimson+Text:ital,wght@0,400;1,400&display=optional" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Raleway:wght@100;200;300;400;500;600;700;800;900&family=Crimson+Text:ital,wght@0,400;1,400&display=optional"></noscript>
 
 <link rel="stylesheet" href="{{ "/assets/css/open-iconic-bootstrap.min.css" | relative_url }}" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="{{ "/assets/css/open-iconic-bootstrap.min.css" | relative_url }}"></noscript>
 <link rel="stylesheet" href="{{ "/assets/css/animate.css" | relative_url }}" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="{{ "/assets/css/animate.css" | relative_url }}"></noscript>
@@ -48,6 +48,10 @@
      (WCAG 1.4.1; Lighthouse "link-in-text-block") */
   section p a:not([class*="btn"]), section li a:not([class*="btn"]):not(.nav-link):not(.dropdown-item) { text-decoration: underline; }
   .breadcrumbs a { text-decoration: none !important; }
+
+  /* Icon fonts load after first paint; reserve each icon's box now so the
+     page doesn't shift when the glyphs arrive (mobile CLS) */
+  [class^="icon-"], [class*=" icon-"], .oi, [class^="ion-"] { display: inline-block; width: 1em; min-height: 1em; line-height: 1; vertical-align: -.125em; }
 
   /* Footer: drop the oversized 3rem left indent so widget links don't crowd/wrap */
   .ftco-footer .ml-md-5 { margin-left: 0 !important; }
