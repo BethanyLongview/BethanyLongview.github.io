@@ -7,6 +7,8 @@ baseurl: ""
 permalink: /:path/
 markdown: kramdown
 highlighter: rouge
+# Publish newsletters added before the 1st of their month (otherwise their page is a 404)
+future: true
 
 collections:
   newsletters:
