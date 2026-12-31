@@ -343,7 +343,7 @@ The home page shows this month's **calendar** alongside a couple of **announceme
 sheets**, side by side — each one clickable to open full size. They're simply images that
 live in `assets/images/`:
 
-- `december-2026-calendar.jpg` — the monthly calendar
+- `january-2027-calendar.jpg` — the monthly calendar
 - `announcement-weekly.jpg` — the weekly announcements sheet
 
 The featured-event box beside the weekly sheet is plain text in `index.html`.
